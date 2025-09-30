@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "HP Laptop",
+    "price": 55000,
+    "image": "https://m.media-amazon.com/images/I/71jG+e7roXL._SL1500_.jpg"
+  },
+  {
+    "id": 2,
+    "name": "iPhone 14",
+    "price": 75000,
+    "image": "https://m.media-amazon.com/images/I/71T5NVOgbpL._SL1500_.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Boat Headphones",
+    "price": 2000,
+    "image": "https://m.media-amazon.com/images/I/61CGHv6kmWL._SL1500_.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "price": 3000,
+    "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/smartwatch/5/s/k/-original-imagybqyg6fktjfq.jpeg?q=70"
+  }
+]
+    

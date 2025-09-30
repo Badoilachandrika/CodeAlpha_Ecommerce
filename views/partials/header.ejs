@@ -1,0 +1,8 @@
+<header>
+  <% if (userName) { %>
+    <p>👋 Welcome, <%= userName %> | <a href="/cart">My Cart</a> | <a href="/logout">Logout</a></p>
+  <% } else { %>
+    <p><a href="/login">Login</a> | <a href="/register">Register</a></p>
+  <% } %>
+</header>
+<hr>
